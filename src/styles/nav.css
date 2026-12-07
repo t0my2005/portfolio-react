@@ -1,0 +1,53 @@
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 260px; /* Ancho de la barra lateral */
+  height: 100vh; /* Ocupa todo el alto de la pantalla */
+  background-color: #2e1d59; /* Violeta oscuro de referencia */
+  
+  /* Centra la imagen y la lista vertical y horizontalmente */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  
+}
+
+.sidebar ul {
+  list-style: none; /* Quita los puntos negros (•) */
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* Centra los textos horizontalmente */
+  gap: 18px; /* Espacio entre cada enlace */
+  margin-bottom: 250px;
+}
+
+.sidebar a {
+  text-decoration: none; /* Quita el subrayado azul */
+  color: #9b7ede; /* Violeta claro */
+  font-family: monospace;
+  font-weight: bold;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: color 0.2s ease;
+}
+.sidebar a:hover,
+.sidebar a.activo {
+  color: #00f5d4; /* Verde agua / turquesa */
+}
+
+
+img {
+  width: 200px;
+  height: 200px;
+  margin-bottom: 70px;
+  margin-left: 40px;
+}

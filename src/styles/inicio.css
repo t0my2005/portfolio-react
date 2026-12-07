@@ -1,0 +1,90 @@
+
+
+
+
+H1 {
+    color:#5ce1e6
+}
+
+span {
+    color:#e60ca4
+}
+.hero-inicio {
+  width: 100%;
+  max-width: 1100px; /* 420px de margen izquierdo + 680px para el texto */
+  margin-left: 0;
+  margin-right: auto;
+  align-self: flex-start;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  padding-left: 305px; /* Igual que en .educacion-seccion para esquivar la sidebar */
+  box-sizing: border-box;
+}
+.hero-inicio h2 {
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  line-height: 1.2;
+  margin: 0;
+  background: linear-gradient(90deg, #a78bfa, #5ce1e6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 12px rgba(167, 139, 250, 0.35));
+}
+
+.hero-inicio p {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: #9b7ede;
+  margin: 0;
+}
+
+.redes-sociales {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  margin-top: 8px;
+  margin-left: 0;
+  padding-left: 0;
+  background: transparent;
+}
+
+.redes-sociales a {
+  display: inline-flex;
+  align-items: center;     /* Centra el SVG verticalmente */
+  justify-content: center;  /* Centra el SVG horizontalmente */
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border-radius: 10px;
+  background-color: rgba(92, 225, 230, 0.08);
+  border: 1.5px solid rgba(92, 225, 230, 0.4);
+  overflow: hidden;
+  transition: all 0.25s ease;
+  
+}
+
+.linkedin {
+  display: block;
+  width: 24px;
+  height: 24px;
+  margin: 0 !important;        /* Fuerza a que no tenga márgenes externos */
+  padding: 0 !important;
+  position: static !important; /* Evita desplazamientos si tienes position en img */
+  object-fit: contain;
+  border-radius: 4px;          /* Suaviza las esquinas por ser .jpg */
+}
+
+
+
+.redes-sociales a:hover {
+  border-color: #5ce1e6;
+  background-color: rgba(92, 225, 230, 0.18);
+  box-shadow: 0 0 15px rgba(92, 225, 230, 0.45);
+  transform: translateY(-3px);
+}

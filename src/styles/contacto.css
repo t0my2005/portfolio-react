@@ -1,0 +1,132 @@
+div {
+    background-color: #130029;
+}
+
+.contacto-seccion {
+    background-color: #130029;
+    text-align: left;
+    padding: 3rem 4rem 3rem 395px; /* Ajustá 320px según el ancho exacto de tu barra lateral */
+    width: 100%;
+    box-sizing: border-box;
+    
+}
+
+.links {
+    display: flex;
+    flex-direction: column;
+    padding-left: 0px;
+    margin-left: -100px;
+   
+}
+
+.link-item {
+    display: flex;
+    align-items: center;
+    gap: 12px; /* separación entre el nombre de la red y el link */
+    padding-left: 20px;
+    margin-top: 30px;
+}
+
+.red-nombre {
+    min-width: 110px; /* opcional: alinea todos los links en la misma columna */
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.link-url {
+    color: #5ce1e6;
+    text-decoration: none;
+    word-break: break-all; /* evita que un link largo rompa el layout en pantallas chicas */
+    
+  }
+
+.link-url:hover {
+    text-decoration: underline;
+    color: #a78bfa;
+}
+
+.redes-sociales {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 16px;
+  width: 100%;
+  margin: 8px 0 0 0;
+  padding: 0;
+  background: transparent;
+}
+
+.redes-sociales a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+  border-radius: 10px;
+  background-color: rgba(92, 225, 230, 0.08);
+  border: 1.5px solid rgba(92, 225, 230, 0.4);
+  overflow: hidden;
+  transition: all 0.25s ease;
+}
+
+.linkedin {
+  display: block;
+  width: 24px;
+  height: 24px;
+  margin: 0 !important;        /* Fuerza a que no tenga márgenes externos */
+  padding: 0 !important;
+  position: static !important; /* Evita desplazamientos si tienes position en img */
+  object-fit: contain;
+  border-radius: 4px;          /* Suaviza las esquinas por ser .jpg */
+}
+
+
+
+.redes-sociales a:hover {
+  border-color: #5ce1e6;
+  background-color: rgba(92, 225, 230, 0.18);
+  box-shadow: 0 0 15px rgba(92, 225, 230, 0.45);
+  transform: translateY(-3px);
+}
+
+.desarrollo {
+  display: flex;
+  flex-direction: column;
+  padding-left: 15px;
+  margin-left: -100px;
+  margin-top: 20px;
+}
+
+
+.red-nombre {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #9b7ede;
+  
+}
+
+.tecnologias {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  margin-top: 10px;
+}
+
+.tecnologias li {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Espacio entre el ícono y el texto */
+  padding: 10px 16px;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 12px;
+  letter-spacing: 2px; /* Ese espaciado entre letras de la imagen */
+  border-radius: 5px; /* En la imagen son rectangulares, sin bordes redondeados */
+  font-weight: 950;
+}

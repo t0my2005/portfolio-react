@@ -1,0 +1,178 @@
+.hero-sobreMi {
+  width: 100%;
+  max-width: 1000px; /* 320px de margen izquierdo + ~680px para el contenido */
+  margin-left: 0;
+  margin-right: auto;
+  align-self: flex-start;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+  padding-left: 320px; /* Ajustá a unos 15-20px más que el ancho real de tu sidebar */
+  box-sizing: border-box;
+}
+
+.hero-sobreMi h2{
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+  line-height: 1.2;
+  margin: 0;
+  background: linear-gradient(90deg, #a78bfa, #5ce1e6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 12px rgba(167, 139, 250, 0.35));
+}
+
+
+
+.hero-sobreMi p {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: #9b7ede;
+  margin: 0;
+}
+
+.titulo {
+  font-size: 25px;
+  line-height: 1.75;
+  color: #5665d8;
+  margin: 0;
+}
+
+.lenguajes {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap; /* Para que bajen de línea si no caben en pantallas chicas */
+  gap: 10px; /* En la imagen están más juntos que 30px */
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  
+  
+}
+
+/* Estilos compartidos para todas las etiquetas */
+.lenguajes li {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Espacio entre el ícono y el texto */
+  padding: 10px 16px;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 12px;
+  letter-spacing: 2px; /* Ese espaciado entre letras de la imagen */
+  border-radius: 5px; /* En la imagen son rectangulares, sin bordes redondeados */
+  font-weight: 950;
+}
+
+.frameworks {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+.frameworks li {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Espacio entre el ícono y el texto */
+  padding: 10px 16px;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 12px;
+  letter-spacing: 2px; /* Ese espaciado entre letras de la imagen */
+  border-radius: 5px; /* En la imagen son rectangulares, sin bordes redondeados */
+  font-weight: 950;
+}
+
+.software li {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Espacio entre el ícono y el texto */
+  padding: 10px 16px;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 12px;
+  letter-spacing: 2px; /* Ese espaciado entre letras de la imagen */
+  border-radius: 5px; /* En la imagen son rectangulares, sin bordes redondeados */
+  font-weight: 950;
+}
+
+.github {
+  background-color: #333; /* Color de fondo para GitHub */
+}
+
+/* Tamaño de los íconos */
+.icono {
+  font-size: 20px;
+}
+
+/* El ícono de JS en la imagen tiene fondo amarillo */
+.icono-js {
+  font-size: 18px;
+  color: #f7df1e;
+}
+
+/* Colores de fondo individuales */
+.html {
+  background-color: #e34c26;
+}
+
+.css {
+  background-color: #1b73ba; /* Azul un poco más cercano al de la imagen */
+}
+
+.javascript {
+  background-color: #323330;
+}
+
+.python {
+  background-color: #306998;
+}
+
+.java {
+  background-color: #b07219;
+}
+
+.react {
+  background-color: #090a0a;
+}
+
+.nodejs {
+  background-color: #1b251b;
+}
+
+.boton-cv {
+  background-color: #ed34ea;
+  color: #000000;
+  font-weight: bold;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: transform 0.12s ease, background-color 0.25s ease, color 0.25s ease;
+  
+}
+
+.boton-cv:hover {
+  background-color: #33b7e2;
+  color: #000000;
+  transform: scale(1.05) translateY(-2px);
+}
+
+.boton-cv:active {
+  transform: scale(0.96) translateY(2px);
+  
+}
+
+.boton-cv a {
+  color: inherit;
+  text-decoration: none;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}

@@ -1,0 +1,26 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #51388b; /* Pinta absolutamente toda la pantalla, incluyendo detrás del Header */
+}
+
+.main-content {
+    background-color: #130029;
+    min-height: 100vh; /* Hace que el <main> ocupe todo el alto de la pantalla aunque esté vacío */
+    margin-left: 260px; /* Ajustalo al ancho exacto de tu Nav */
+}
+
+
+section {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white; /* Para que las letras no se pierdan en el fondo oscuro */
+}
+

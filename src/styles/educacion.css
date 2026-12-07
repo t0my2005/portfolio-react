@@ -1,0 +1,49 @@
+.educacion-seccion {
+    background-color: #130029;
+    text-align: left;
+    padding: 3rem 4rem 3rem 305px; /* Ajustá 320px según el ancho exacto de tu barra lateral */
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.educacion-container {
+    padding-left: 0;
+    margin: 0;
+}
+
+h2 {
+    font-size: 2.8rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    line-height: 1.2;
+    margin: 0 0 1.5rem 0;
+    background: linear-gradient(90deg, #a78bfa, #5ce1e6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    filter: drop-shadow(0 0 12px rgba(167, 139, 250, 0.35));
+}
+
+.experiencia,
+.titulos {
+    font-size: 25px;
+    line-height: 1.75;
+    color: #5665d8;
+    margin: 0 0 2.5rem 0;
+    padding-left: 0; /* Quita la sangría por defecto de los <ul> */
+    list-style-type: none;
+}
+
+.descripcion {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: #9b7ede;
+    margin: 0 0 1.4rem 2px;
+}
+
+.titulos li svg,
+.experiencia li svg {
+  margin-right: 8px;
+  margin-bottom: 10px;
+  color: #5ce1e6;
+  vertical-align: middle;
+}
