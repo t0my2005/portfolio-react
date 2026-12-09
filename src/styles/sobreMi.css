@@ -77,6 +77,25 @@
   font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
+.bases-datos {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.software {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
 
 .frameworks li {
   display: flex;
@@ -92,6 +111,19 @@
 }
 
 .software li {
+  display: flex;
+  align-items: center;
+  gap: 10px; /* Espacio entre el ícono y el texto */
+  padding: 10px 16px;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 12px;
+  letter-spacing: 2px; /* Ese espaciado entre letras de la imagen */
+  border-radius: 5px; /* En la imagen son rectangulares, sin bordes redondeados */
+  font-weight: 950;
+}
+
+.bases-datos li {
   display: flex;
   align-items: center;
   gap: 10px; /* Espacio entre el ícono y el texto */
@@ -146,6 +178,26 @@
 
 .nodejs {
   background-color: #1b251b;
+}
+
+.express {
+  background-color: #000000;
+}
+
+.mongodb {
+  background-color: #44c044;
+}
+
+.mysql {
+  background-color: #47ade8;
+}
+
+.vscode {
+  background-color: #007acc;
+}
+
+.netbeans {
+  background-color: #4d6db1;
 }
 
 .boton-cv {

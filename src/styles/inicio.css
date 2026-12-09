@@ -35,13 +35,21 @@ span {
   filter: drop-shadow(0 0 12px rgba(167, 139, 250, 0.35));
 }
 
-.hero-inicio p {
+.hero-text {
   font-size: 1.05rem;
   line-height: 1.75;
   color: #9b7ede;
   margin: 0;
 }
 
+/*
+.hero-text {
+  font-size: 1.05rem;
+  line-height: 1.75;
+  color: #ffffff;
+  margin: 0;
+}
+*/
 .redes-sociales {
   display: flex;
   align-items: center;
@@ -88,3 +96,4 @@ span {
   box-shadow: 0 0 15px rgba(92, 225, 230, 0.45);
   transform: translateY(-3px);
 }
+

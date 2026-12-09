@@ -7,8 +7,7 @@ function Inicio() {
         <div className="hero-inicio">
             <h1>TOMÁS <span>JURADO</span></h1>
             <h2>BIENVENIDO A MI PORTAFOLIO</h2>
-            <p>Hola, soy Tomy. Estudiante de la Tecnicatura en programación y desarrollador web enfocado en React, Node.js y 
-                bases de datos. Diseño y construyo aplicaciones modernas, rápidas y pensadas para resolver problemas reales.</p>
+            <p className="hero-text">Hola, soy Tomy. Estudiante de Programación en la UTN y desarrollador full stack enfocado en React, Node.js, Express y bases de datos. Construyo aplicaciones web, APIs REST y arquitecturas escalables. Actualmente busco sumarme a un equipo como Desarrollador Trainee / Junior.</p>
             <div className="redes-sociales">
                 <a 
                     href="https://www.linkedin.com/in/tom%C3%A1s-angel-jurado-b8b553298/" 
@@ -59,7 +58,9 @@ function Inicio() {
                     </svg>
                 </a>
             </div>
+            
         </div>
+        
     )
 }
 

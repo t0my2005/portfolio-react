@@ -4,6 +4,9 @@ import { FaHtml5, FaCss3Alt, FaPython, FaJava, FaGithub } from "react-icons/fa";
 import { SiJavascript } from "react-icons/si";
 import { FaReact } from "react-icons/fa";
 import { SiNodedotjs } from "react-icons/si";
+import { SiMysql, SiMongodb, SiExpress, SiGit } from "react-icons/si";
+import { SiApachenetbeanside } from "react-icons/si";
+import { VscVscode } from "react-icons/vsc";
 
 
 function SobreMi() {
@@ -34,13 +37,20 @@ function SobreMi() {
             <ul className="frameworks">
                 <li className="react"><FaReact className="icono" color="61dafb"/> REACT</li>
                 <li className="nodejs"><SiNodedotjs className="icono" color="339933"/> NODE.JS</li>
+                <li className="express"><SiExpress className="icono" color="#ffffff"/> EXPRESS.JS</li>
+            </ul>
+            <h3 className="titulo">BASES DE DATOS</h3>
+            <ul className="bases-datos">
+                <li className="mysql"><SiMysql className="icono" color="#ffffff"/> MYSQL</li>
+                <li className="mongodb"><SiMongodb className="icono" color="#ffffff"/> MONGODB</li>
             </ul>
             <h3 className="titulo">SOFTWARE Y HERRAMIENTAS</h3>
             <ul className="software">
-                
                 <li className="github"><FaGithub className="icono"/>GitHub</li>
+                <li className="vscode"><VscVscode className="icono" color="#ffffff" /> VS CODE</li>
+                <li className="netbeans"><SiApachenetbeanside className="icono" color="#ffffff" /> NETBEANS</li>
             </ul>
-
+           
         </div>
     )
 }

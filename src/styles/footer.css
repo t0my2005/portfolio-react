@@ -1,0 +1,15 @@
+.footer-container {
+    position: fixed;
+    bottom: 20px;  /* Separación desde abajo */
+    right: 30px;   /* Separación desde la derecha */
+    width: auto;
+    margin: 0;
+    padding: 0;
+    z-index: 10;
+}
+
+.footer-text {
+    margin: 0;
+    font-size: 0.85rem;
+    color: rgba(255, 255, 255, 0.6); /* Opcional: un poco más sutil */
+}

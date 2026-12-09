@@ -8,6 +8,7 @@ import SobreMi from './components/SobreMi';
 import Educacion from './components/Educacion';
 import Proyectos from './components/Proyectos';
 import Contacto from './components/Contacto';
+import Footer from './components/Footer';
 
 function App() {
   // Estado que guarda el nombre de la sección visible actualmente (arranca en 'inicio')
@@ -34,6 +35,7 @@ function App() {
           {secciones[seccionActiva]}
         </section>
       </Main>
+      <Footer />
     </div>
   );
 }
